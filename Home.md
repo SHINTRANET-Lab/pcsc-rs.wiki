@@ -1,1 +1,1 @@
-Welcome to the pcsc-rs wiki!
+Welcome to the mimizk-rs wiki!
